@@ -1,80 +1,13 @@
 {
   "total": 521372,
-  "last24h": 237,
-  "recentTxs": [
-    {
-      "hash": "0x96b259ecfdd1295011efd0bcb8251547f1e543a1579c23a582b088baaf23939c",
-      "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
-      "value": "0",
-      "blockNumber": 56427453,
-      "timeStamp": 1797322705
-    },
-    {
-      "hash": "0x4e80882861cd2bbe79e3da9d33324192f0e1e7061bce3b8bd0ea93cd59205387",
-      "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
-      "value": "0",
-      "blockNumber": 56427444,
-      "timeStamp": 1797322694
-    },
-    {
-      "hash": "0xcd8195e10ded08afa7534dbdf867ce2490f9ff3bbb5ef521acedce069f7b934d",
-      "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
-      "value": "0",
-      "blockNumber": 56427437,
-      "timeStamp": 1797322685
-    },
-    {
-      "hash": "0x4675803520982a0a8ab802f639a27393f30e383525cbb8e52a7b88bf8314bfb9",
-      "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
-      "value": "0",
-      "blockNumber": 56427428,
-      "timeStamp": 1797322674
-    },
-    {
-      "hash": "0xdce3db7cb4758b72fa71664de7114405db5011caffac49b670e89c87fd6b6d0f",
-      "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
-      "value": "0",
-      "blockNumber": 56427420,
-      "timeStamp": 1797322664
-    },
-    {
-      "hash": "0xb5ad91e0706807535506d57e62ec6f099cc3f7203c8503f61203f43a7d688036",
-      "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
-      "value": "0",
-      "blockNumber": 56427411,
-      "timeStamp": 1797322653
-    },
-    {
-      "hash": "0xad5cf8eed543d18c585d328cf51d4075c198a0a87496a1ed6e976c9f67363652",
-      "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
-      "value": "0",
-      "blockNumber": 56427403,
-      "timeStamp": 1797322640
-    },
-    {
-      "hash": "0x6a8b0ac110603e27a01bdc9262d9d59f8e9378c42e20464b441835b47d34fbe2",
-      "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
-      "value": "0",
-      "blockNumber": 56427394,
-      "timeStamp": 1797322630
-    },
-    {
-      "hash": "0x457859d9f317904f05ba9a95955648dccca183f64d35a251f797e64ac7390707",
-      "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
-      "value": "0",
-      "blockNumber": 56427386,
-      "timeStamp": 1797322620
-    },
-    {
-      "hash": "0x2819c7e549d3eef9b115b5f538caab79afd2ebdfd0ea1a7c20d2084edb1e1a67",
-      "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
-      "value": "0",
-      "blockNumber": 56427378,
-      "timeStamp": 1797322610
-    }
-  ],
-  "lastUpdated": "2026-12-15T08:21:37.041Z",
+  "last24h": 104,
+  "recentTxs": [],
+  "lastUpdated": "2026-12-16T03:52:05.744Z",
   "dailyCounts": [
+    {
+      "date": "2026-12-16",
+      "count": 0
+    },
     {
       "date": "2026-12-15",
       "count": 104
@@ -190,10 +123,6 @@
     {
       "date": "2026-11-17",
       "count": 758
-    },
-    {
-      "date": "2026-11-16",
-      "count": 909
     }
   ]
 }
