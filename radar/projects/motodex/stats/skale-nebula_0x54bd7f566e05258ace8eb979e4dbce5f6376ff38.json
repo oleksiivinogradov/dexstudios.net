@@ -1,80 +1,84 @@
 {
-  "total": 527038,
-  "last24h": 1261,
+  "total": 527090,
+  "last24h": 507,
   "recentTxs": [
     {
-      "hash": "0x2de6d520e579db1c0e344655fe8860a06fcd9b32551380e5c19e59b00eba219e",
+      "hash": "0x65a43d98a93ee26449edc4beeaa04ee5c688d29353b7c0e5e5e07aa3f6b41725",
       "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
       "value": "0",
-      "blockNumber": 57123270,
-      "timeStamp": 1798228807
+      "blockNumber": 57134924,
+      "timeStamp": 1798243822
     },
     {
-      "hash": "0xa9f1664fd1a5a59a9952bb853cd20bc5f31654552278134536d93095d06b5110",
+      "hash": "0x21189858269cecf49856664eed75551af86c0e91080a11c37e6564d9cdb27258",
       "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
       "value": "0",
-      "blockNumber": 57123261,
-      "timeStamp": 1798228795
+      "blockNumber": 57134916,
+      "timeStamp": 1798243810
     },
     {
-      "hash": "0x8d4bd4c80862f24358963f8c1fb9f496f4b669c92cb57a4d890dc0feafcf8d50",
+      "hash": "0xea2b9cd60947a417d5b04ff3e5d6e4e8a3e938a09546744fbb0b35aa06076c82",
       "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
       "value": "0",
-      "blockNumber": 57123253,
-      "timeStamp": 1798228786
+      "blockNumber": 57134907,
+      "timeStamp": 1798243799
     },
     {
-      "hash": "0x31db0f2d0ea42332202ebefb34eb28297a29f889a56415a7acb5196bf9520dba",
+      "hash": "0xa6b0f5c4cda4ad62c41050c61f319525717fcc1041161a07560297fa343e42d6",
       "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
       "value": "0",
-      "blockNumber": 57123244,
-      "timeStamp": 1798228773
+      "blockNumber": 57134898,
+      "timeStamp": 1798243785
     },
     {
-      "hash": "0xcc635950246e02a3e92326587ae7ae641c03e99b4258aef58d71fc544b57fe4f",
+      "hash": "0x447aeb48dd6d31b95aca52e5fa8e0869e655519f65523fcebd82ddf2a45f4772",
       "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
       "value": "0",
-      "blockNumber": 57123236,
-      "timeStamp": 1798228762
+      "blockNumber": 57134891,
+      "timeStamp": 1798243774
     },
     {
-      "hash": "0x4091e193f6d8aaaeb04edbc371d9a3eac60f9b90fcc17b3e03eebdc8d7bb3871",
+      "hash": "0x95621985436e4ba0f9d15fa3557cfe94d10a9a629ddb20755783971b5bd3d3c5",
       "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
       "value": "0",
-      "blockNumber": 57123230,
-      "timeStamp": 1798228752
+      "blockNumber": 57134883,
+      "timeStamp": 1798243763
     },
     {
-      "hash": "0xe727d3822be48ca40ede0ab9249cfce6aa541915106d57db7f059e894098624f",
+      "hash": "0x57a10eb94f99bdc0ccdf790f422b51d288eb4894a24d5794ea4e2cde2271f55b",
       "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
       "value": "0",
-      "blockNumber": 57123222,
-      "timeStamp": 1798228742
+      "blockNumber": 57134875,
+      "timeStamp": 1798243752
     },
     {
-      "hash": "0xf92f0ad8596e5aa379f1ac61dd6a1c4165cf79f658415260c54f675755a9fd28",
+      "hash": "0x29cdfb37126c20868c5da2b0b7dad87124077d5a8d211768d27c2788af3e7043",
       "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
       "value": "0",
-      "blockNumber": 57123214,
-      "timeStamp": 1798228731
+      "blockNumber": 57134869,
+      "timeStamp": 1798243739
     },
     {
-      "hash": "0xa49eb44b8896e6a3f283b5e0a15c034e4614b61e490aaf227df4b7ed310ee8ac",
+      "hash": "0x4974a466d44c36b8bd4fe8131b0fd876690e36910a00118bbb94361482c218bf",
       "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
       "value": "0",
-      "blockNumber": 57123205,
-      "timeStamp": 1798228719
+      "blockNumber": 57134860,
+      "timeStamp": 1798243726
     },
     {
-      "hash": "0x93e8271aa90478e24937125f346c0726e5b864ecf928915e2b0d5efdcf47106c",
+      "hash": "0x4efc7a47c671265f48ae614837f5499f522af5779989ad2565631c6cfd8a601c",
       "from": "0xdA22293aa75E005f7A6411a85f5aE053eBAfd3a9",
       "value": "0",
-      "blockNumber": 57123196,
-      "timeStamp": 1798228709
+      "blockNumber": 57134853,
+      "timeStamp": 1798243716
     }
   ],
-  "lastUpdated": "2026-12-25T20:17:30.884Z",
+  "lastUpdated": "2026-12-26T00:17:10.710Z",
   "dailyCounts": [
+    {
+      "date": "2026-12-26",
+      "count": 52
+    },
     {
       "date": "2026-12-25",
       "count": 455
@@ -190,10 +194,6 @@
     {
       "date": "2026-11-27",
       "count": 150
-    },
-    {
-      "date": "2026-11-26",
-      "count": 126
     }
   ]
 }
